@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en" data-font="md" data-contrast="normal">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Popular Citizen Services — Bangladesh Portal</title>
+  <meta name="description" content="Browse all 8 core Bangladesh government citizen services with upfront fees, processing times, and interactive tools." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-en="Skip to main content" data-bn="মূল অংশে যান">Skip to main content</a>
+
+  <!-- Header & Unified 3-Line Menu -->
+  <header class="site-header">
+    <div class="container main-nav">
+      <a href="index.html" class="brand-link">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/>
+          </svg>
+        </span>
+        <span>
+          <span class="brand-title" data-en="Bangladesh Portal" data-bn="বাংলাদেশ পোর্টাল">Bangladesh Portal</span>
+          <span class="brand-subtitle" data-en="National Citizen Service Hub" data-bn="জাতীয় নাগরিক সেবা কেন্দ্র">National Citizen Service Hub</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="index.html" data-en="Services" data-bn="সেবাসমূহ">Services</a></li>
+          <li><a href="all-services.html" aria-current="page" data-en="All Services" data-bn="সকল সেবা">All Services</a></li>
+          <li><a href="service-epassport.html" data-en="e-Passport Guide" data-bn="ই-পাসপোর্ট গাইড">e-Passport Guide</a></li>
+          <li><a href="index.html#tracker" data-en="Track Status" data-bn="আবেদন যাচাই">Track Status</a></li>
+          <li><a href="index.html#notices" data-en="Notices" data-bn="নোটিশ বোর্ড">Notices</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="service-epassport.html" class="btn btn-primary btn-sm hide-mobile" data-en="MyGov Sign In" data-bn="মাইগভ লগইন">MyGov Sign In</a>
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Menu & display settings" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer">
+      <div class="container">
+        <ul class="drawer-nav-list">
+          <li><a href="index.html" data-en="Home" data-bn="হোম">Home</a></li>
+          <li><a href="all-services.html" data-en="All Services" data-bn="সকল সেবা">All Services</a></li>
+          <li><a href="service-epassport.html" data-en="e-Passport Guide" data-bn="ই-পাসপোর্ট গাইড">e-Passport Guide</a></li>
+          <li><a href="index.html#tracker" data-en="Track Application" data-bn="আবেদন ট্র্যাক করুন">Track Application</a></li>
+          <li><a href="index.html#helplines" data-en="Emergency Helplines" data-bn="জরুরি হেল্পলাইন">Emergency Helplines</a></li>
+        </ul>
+        <div class="drawer-controls" role="group" aria-label="Display & language controls">
+          <div class="font-stepper" role="group" aria-label="Text size percentage">
+            <button type="button" class="stepper-btn" id="font-dec-btn" aria-label="Decrease text size">−</button>
+            <span class="stepper-val" id="font-pct-label" aria-live="polite">50%</span>
+            <button type="button" class="stepper-btn" id="font-inc-btn" aria-label="Increase text size">+</button>
+          </div>
+
+          <div class="drawer-controls__right">
+            <div class="control-pair">
+              <span class="control-label" data-en="Theme:" data-bn="থিম:">Theme:</span>
+              <button type="button" class="theme-switch" id="theme-toggle-btn" role="switch" aria-checked="false" aria-label="Toggle dark mode">
+                <span class="theme-switch__track">
+                  <span class="theme-switch__thumb">
+                    <svg class="theme-icon theme-icon--sun" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                      <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+                    </svg>
+                    <svg class="theme-icon theme-icon--moon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                    </svg>
+                  </span>
+                </span>
+              </button>
+            </div>
+
+            <div class="control-pair">
+              <span class="control-label" data-en="Language:" data-bn="ভাষা:">Language:</span>
+              <div class="lang-switch" role="group" aria-label="Language">
+                <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+                <button type="button" class="lang-btn" data-lang="bn" aria-pressed="false">বাংলা</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="page-hero">
+      <div class="container">
+        <nav aria-label="Breadcrumb">
+          <ol class="breadcrumb">
+            <li><a href="index.html" data-en="Home" data-bn="হোম">Home</a></li>
+            <li aria-hidden="true">/</li>
+            <li aria-current="page" data-en="Popular Citizen Services" data-bn="জনপ্রিয় নাগরিক সেবাসমূহ">Popular Citizen Services</li>
+          </ol>
+        </nav>
+        <div class="service-header">
+          <div>
+            <h1 data-en="Popular Citizen Services" data-bn="জনপ্রিয় নাগরিক সেবাসমূহ">Popular Citizen Services</h1>
+            <p class="service-header__sub" data-en="Browse all 8 core Bangladesh government citizen services with upfront fees, timelines, and interactive tools." data-bn="নির্ধারিত ফি, সময়সীমা এবং ইন্টারঅ্যাক্টিভ টুলসহ বাংলাদেশের প্রধান ৮টি নাগরিক সেবা দেখুন।">
+              Browse all 8 core Bangladesh government citizen services with upfront fees, timelines, and interactive tools.
+            </p>
+          </div>
+          <div class="service-header__actions">
+            <a href="index.html" class="btn btn-secondary btn-sm" data-en="← Back to Home" data-bn="← হোমে ফিরুন">← Back to Home</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-label="All citizen services">
+      <div class="container">
+        <div class="card-grid">
+          <article class="service-card">
+            <div class="service-card__top">
+              <span class="badge badge-hybrid" data-en="Online + Biometrics" data-bn="অনলাইন + বায়োমেট্রিক">Online + Biometrics</span>
+              <span class="service-card__agency" data-en="DIP" data-bn="পাসপোর্ট অধিদপ্তর">DIP</span>
+            </div>
+            <h3 data-en="e-Passport Application & Renewal" data-bn="ই-পাসপোর্ট আবেদন ও নবায়ন">e-Passport Application &amp; Renewal</h3>
+            <p data-en="Apply online, pay your fee digitally, and schedule a single visit to your nearest passport office." data-bn="অনলাইনে আবেদন করুন, ডিজিটাল ফি পরিশোধ করুন এবং নিকটস্থ অফিসে বায়োমেট্রিক দিন।">Apply online, pay your fee digitally, and schedule a single visit to your nearest passport office.</p>
+            <div class="service-card__meta">
+              <div><span class="meta-label" data-en="Fee" data-bn="ফি">Fee</span><span class="meta-value" data-en="৳4,025 – ৳13,800" data-bn="৳৪,০২৫ – ৳১৩,৮০০">৳4,025 – ৳13,800</span></div>
+              <div><span class="meta-label" data-en="Est. Time" data-bn="সময়">Est. Time</span><span class="meta-value" data-en="2–21 work days" data-bn="২–২১ কর্মদিবস">2–21 work days</span></div>
+            </div>
+            <a href="service-epassport.html" class="btn btn-primary btn-sm" data-en="View Full Guide →" data-bn="বিস্তারিত গাইড →">View Full Guide →</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__top">
+              <span class="badge badge-online" data-en="100% Online" data-bn="সম্পূর্ণ অনলাইন">100% Online</span>
+              <span class="service-card__agency" data-en="EC & BDRIS" data-bn="ইসি ও বিডিআরআইএস">EC &amp; BDRIS</span>
+            </div>
+            <h3 data-en="NID Correction & Birth Registration" data-bn="জাতীয় পরিচয়পত্র ও জন্ম নিবন্ধন">NID Correction &amp; Birth Registration</h3>
+            <p data-en="Correct National ID details, check Smart Card status, or register and verify digital Birth Certificates." data-bn="অনলাইনে এনআইডি তথ্য সংশোধন, স্মার্ট কার্ড যাচাই এবং জন্ম নিবন্ধন আবেদন করুন।">Correct National ID details, check Smart Card status, or register and verify digital Birth Certificates.</p>
+            <div class="service-card__meta">
+              <div><span class="meta-label" data-en="Fee" data-bn="ফি">Fee</span><span class="meta-value" data-en="Free – ৳575" data-bn="বিনামূল্যে – ৳৫৭৫">Free – ৳575</span></div>
+              <div><span class="meta-label" data-en="Est. Time" data-bn="সময়">Est. Time</span><span class="meta-value" data-en="5–30 days" data-bn="৫–৩০ দিন">5–30 days</span></div>
+            </div>
+            <a href="service.html?s=identity" class="btn btn-secondary btn-sm" data-en="View Guide →" data-bn="গাইড দেখুন →">View Guide →</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__top">
+              <span class="badge badge-online" data-en="100% Online" data-bn="সম্পূর্ণ অনলাইন">100% Online</span>
+              <span class="service-card__agency" data-en="Ministry of Land" data-bn="ভূমি মন্ত্রণালয়">Ministry of Land</span>
+            </div>
+            <h3 data-en="Land Development Tax & e-Mutation" data-bn="ভূমি উন্নয়ন কর ও ই-নামজারি">Land Development Tax &amp; e-Mutation</h3>
+            <p data-en="Pay annual land tax digitally via e-Dakhila, estimate fees, or apply for digital land mutation." data-bn="অনলাইনে ই-দাখিলায় ভূমি কর পরিশোধ করুন অথবা ই-নামজারির আবেদন করুন।">Pay annual land tax digitally via e-Dakhila, estimate fees, or apply for digital land mutation.</p>
+            <div class="service-card__meta">
+              <div><span class="meta-label" data-en="Fee" data-bn="ফি">Fee</span><span class="meta-value" data-en="৳1,170 (Mutation)" data-bn="৳১,১৭০ (নামজারি)">৳1,170 (Mutation)</span></div>
+              <div><span class="meta-label" data-en="Est. Time" data-bn="সময়">Est. Time</span><span class="meta-value" data-en="Up to 28 days" data-bn="সর্বোচ্চ ২৮ দিন">Up to 28 days</span></div>
+            </div>
+            <a href="service.html?s=land" class="btn btn-secondary btn-sm" data-en="View Guide →" data-bn="গাইড দেখুন →">View Guide →</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__top">
+              <span class="badge badge-hybrid" data-en="24/7 Telehealth" data-bn="২৪/৭ টেলিহেলথ">24/7 Telehealth</span>
+              <span class="service-card__agency" data-en="DGHS" data-bn="স্বাস্থ্য অধিদপ্তর">DGHS</span>
+            </div>
+            <h3 data-en="Public Hospitals & Emergency (16263)" data-bn="সরকারি হাসপাতাল ও স্বাস্থ্য বাতায়ন">Public Hospitals &amp; Emergency (16263)</h3>
+            <p data-en="Locate major public hospitals by division, reach 24/7 doctors on 16263, and check EPI vaccines." data-bn="বিভাগ অনুযায়ী সরকারি হাসপাতাল খুঁজুন এবং ১৬২৬৩-এ ২৪/৭ চিকিৎসক পরামর্শ নিন।">Locate major public hospitals by division, reach 24/7 doctors on 16263, and check EPI vaccines.</p>
+            <div class="service-card__meta">
+              <div><span class="meta-label" data-en="OPD Fee" data-bn="টিকিট">OPD Fee</span><span class="meta-value" data-en="৳5 – ৳10" data-bn="৳৫ – ৳১০">৳5 – ৳10</span></div>
+              <div><span class="meta-label" data-en="Helpline" data-bn="হেল্পলাইন">Helpline</span><span class="meta-value">16263 / 999</span></div>
+            </div>
+            <a href="service.html?s=health" class="btn btn-secondary btn-sm" data-en="View Guide →" data-bn="গাইড দেখুন →">View Guide →</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__top">
+              <span class="badge badge-online" data-en="Instant Online" data-bn="তাৎক্ষণিক অনলাইন">Instant Online</span>
+              <span class="service-card__agency" data-en="Boards & BPSC" data-bn="শিক্ষা বোর্ড ও বিপিএসসি">Boards &amp; BPSC</span>
+            </div>
+            <h3 data-en="Exam Results, Stipends & Govt Jobs" data-bn="ফলাফল, উপবৃত্তি ও সরকারি চাকরি">Exam Results, Stipends &amp; Govt Jobs</h3>
+            <p data-en="Check SSC/HSC board results, verify academic records, and apply via unified Teletalk portals." data-bn="বোর্ড পরীক্ষার ফলাফল দেখুন এবং টেলিটকের মাধ্যমে সরকারি চাকরির আবেদন করুন।">Check SSC/HSC board results, verify academic records, and apply via unified Teletalk portals.</p>
+            <div class="service-card__meta">
+              <div><span class="meta-label" data-en="Job Fee" data-bn="চাকরি ফি">Job Fee</span><span class="meta-value" data-en="৳100 – ৳200" data-bn="৳১০০ – ৳২০০">৳100 – ৳200</span></div>
+              <div><span class="meta-label" data-en="Results" data-bn="ফলাফল">Results</span><span class="meta-value" data-en="Instant" data-bn="তাৎক্ষণিক">Instant</span></div>
+            </div>
+            <a href="service.html?s=education" class="btn btn-secondary btn-sm" data-en="View Guide →" data-bn="গাইড দেখুন →">View Guide →</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__top">
+              <span class="badge badge-online" data-en="Instant Online" data-bn="তাৎক্ষণিক অনলাইন">Instant Online</span>
+              <span class="service-card__agency" data-en="NBR" data-bn="জাতীয় রাজস্ব বোর্ড">NBR</span>
+            </div>
+            <h3 data-en="e-TIN Registration & Tax Return" data-bn="ই-টিআইএন ও আয়কর রিটার্ন">e-TIN Registration &amp; Tax Return</h3>
+            <p data-en="Generate your 12-digit Taxpayer Identification Number instantly and estimate annual income tax." data-bn="তাৎক্ষণিকভাবে ১২ ডিজিটের টিআইএন তৈরি করুন এবং আনুমানিক আয়কর হিসাব করুন।">Generate your 12-digit Taxpayer Identification Number instantly and estimate annual income tax.</p>
+            <div class="service-card__meta">
+              <div><span class="meta-label" data-en="Fee" data-bn="ফি">Fee</span><span class="meta-value" data-en="Free" data-bn="বিনামূল্যে">Free</span></div>
+              <div><span class="meta-label" data-en="Est. Time" data-bn="সময়">Est. Time</span><span class="meta-value" data-en="Instant" data-bn="তাৎক্ষণিক">Instant</span></div>
+            </div>
+            <a href="service.html?s=business" class="btn btn-secondary btn-sm" data-en="View Guide →" data-bn="গাইড দেখুন →">View Guide →</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__top">
+              <span class="badge badge-new" data-en="50%–70% Subsidy" data-bn="৫০%–৭০% ভর্তুকি">50%–70% Subsidy</span>
+              <span class="service-card__agency" data-en="DAE · Krishi" data-bn="কৃষি অধিদপ্তর">DAE · Krishi</span>
+            </div>
+            <h3 data-en="Agriculture Subsidies & Krishi (16123)" data-bn="কৃষি ভর্তুকি ও ১৬১২৩ পরামর্শ">Agriculture Subsidies &amp; Krishi (16123)</h3>
+            <p data-en="Get seasonal crop advisories, subsidized fertilizers & machinery grants, and call 16123 experts." data-bn="মৌসুমি ফসল পরামর্শ, সরকারি ভর্তুকি এবং ১৬১২৩-এ কৃষি বিশেষজ্ঞের সহায়তা নিন।">Get seasonal crop advisories, subsidized fertilizers &amp; machinery grants, and call 16123 experts.</p>
+            <div class="service-card__meta">
+              <div><span class="meta-label" data-en="Farm Loan" data-bn="কৃষি ঋণ">Farm Loan</span><span class="meta-value" data-en="4% Interest" data-bn="৪% সুদ">4% Interest</span></div>
+              <div><span class="meta-label" data-en="Helpline" data-bn="হেল্পলাইন">Helpline</span><span class="meta-value">16123</span></div>
+            </div>
+            <a href="service.html?s=agriculture" class="btn btn-secondary btn-sm" data-en="View Guide →" data-bn="গাইড দেখুন →">View Guide →</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__top">
+              <span class="badge badge-online" data-en="100% Online" data-bn="সম্পূর্ণ অনলাইন">100% Online</span>
+              <span class="service-card__agency" data-en="Bangladesh Police" data-bn="বাংলাদেশ পুলিশ">Bangladesh Police</span>
+            </div>
+            <h3 data-en="Police Clearance & Online GD" data-bn="পুলিশ ক্লিয়ারেন্স ও অনলাইন জিডি">Police Clearance &amp; Online GD</h3>
+            <p data-en="Request a QR-verified police clearance certificate or file an Online GD without visiting a Thana." data-bn="কিউআর-যুক্ত পুলিশ ক্লিয়ারেন্স অথবা থানায় না গিয়েই অনলাইন জিডি করুন।">Request a QR-verified police clearance certificate or file an Online GD without visiting a Thana.</p>
+            <div class="service-card__meta">
+              <div><span class="meta-label" data-en="Fee" data-bn="ফি">Fee</span><span class="meta-value" data-en="৳500 / GD Free" data-bn="৳৫০০ / জিডি ফ্রি">৳500 / GD Free</span></div>
+              <div><span class="meta-label" data-en="Est. Time" data-bn="সময়">Est. Time</span><span class="meta-value" data-en="7–15 work days" data-bn="৭–১৫ কর্মদিবস">7–15 work days</span></div>
+            </div>
+            <a href="service.html?s=legal" class="btn btn-secondary btn-sm" data-en="View Guide →" data-bn="গাইড দেখুন →">View Guide →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <span data-en="UI Design Concept · Bangladesh National Service Hub" data-bn="ইউআই ডিজাইন ধারণা · বাংলাদেশ জাতীয় সেবা কেন্দ্র">UI Design Concept · Bangladesh National Service Hub</span>
+        <span>Helpline: 333 · Emergency: 999</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
