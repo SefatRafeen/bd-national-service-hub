@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en" data-font="md" data-contrast="normal">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bangladesh National Service Hub — Citizen Portal</title>
+  <meta name="description" content="Find, understand, and apply for Bangladesh government services in one accessible, bilingual portal." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-en="Skip to main content" data-bn="মূল অংশে যান">Skip to main content</a>
+
+  <!-- Header & Unified 3-Dot Menu -->
+  <header class="site-header">
+    <div class="container main-nav">
+      <a href="index.html" class="brand-link">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/>
+          </svg>
+        </span>
+        <span>
+          <span class="brand-title" data-en="Bangladesh Portal" data-bn="বাংলাদেশ পোর্টাল">Bangladesh Portal</span>
+          <span class="brand-subtitle" data-en="National Citizen Service Hub" data-bn="জাতীয় নাগরিক সেবা কেন্দ্র">National Citizen Service Hub</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="index.html" aria-current="page" data-en="Services" data-bn="সেবাসমূহ">Services</a></li>
+          <li><a href="service-epassport.html" data-en="e-Passport Guide" data-bn="ই-পাসপোর্ট গাইড">e-Passport Guide</a></li>
+          <li><a href="#tracker" data-en="Track Status" data-bn="আবেদন যাচাই">Track Status</a></li>
+          <li><a href="#notices" data-en="Notices" data-bn="নোটিশ বোর্ড">Notices</a></li>
+          <li><a href="#helplines" data-en="Helplines" data-bn="জরুরি সহায়তা">Helplines</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="service-epassport.html" class="btn btn-primary btn-sm hide-mobile" data-en="MyGov Sign In" data-bn="মাইগভ লগইন">MyGov Sign In</a>
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Menu & display settings" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer">
+      <div class="container">
+        <ul class="drawer-nav-list">
+          <li><a href="index.html" data-en="All Services" data-bn="সকল সেবা">All Services</a></li>
+          <li><a href="service-epassport.html" data-en="e-Passport Guide" data-bn="ই-পাসপোর্ট গাইড">e-Passport Guide</a></li>
+          <li><a href="#tracker" data-en="Track Application" data-bn="আবেদন ট্র্যাক করুন">Track Application</a></li>
+          <li><a href="#notices" data-en="Notices & Updates" data-bn="নোটিশ ও আপডেট">Notices &amp; Updates</a></li>
+          <li><a href="#helplines" data-en="Emergency Helplines" data-bn="জরুরি হেল্পলাইন">Emergency Helplines</a></li>
+        </ul>
+        <div class="drawer-controls" role="group" aria-label="Display & language controls">
+          <div class="font-stepper" role="group" aria-label="Text size percentage">
+            <button type="button" class="stepper-btn" id="font-dec-btn" aria-label="Decrease text size">−</button>
+            <span class="stepper-val" id="font-pct-label" aria-live="polite">50%</span>
+            <button type="button" class="stepper-btn" id="font-inc-btn" aria-label="Increase text size">+</button>
+          </div>
+
+          <div class="drawer-controls__right">
+            <div class="control-pair">
+              <span class="control-label" data-en="Theme:" data-bn="থিম:">Theme:</span>
+              <button type="button" class="theme-switch" id="theme-toggle-btn" role="switch" aria-checked="false" aria-label="Toggle dark mode">
+                <span class="theme-switch__track">
+                  <span class="theme-switch__thumb">
+                    <svg class="theme-icon theme-icon--sun" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                      <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+                    </svg>
+                    <svg class="theme-icon theme-icon--moon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                    </svg>
+                  </span>
+                </span>
+              </button>
+            </div>
+
+            <div class="control-pair">
+              <span class="control-label" data-en="Language:" data-bn="ভাষা:">Language:</span>
+              <div class="lang-switch" role="group" aria-label="Language">
+                <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+                <button type="button" class="lang-btn" data-lang="bn" aria-pressed="false">বাংলা</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- Hero & Smart Search -->
+    <section class="hero" id="hero-section" aria-labelledby="hero-title">
+      <!-- Interactive & Architectural Civic Background Artwork -->
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__glow"></div>
+        <svg class="hero__art" viewBox="0 0 1440 420" fill="none" preserveAspectRatio="xMidYMax slice">
+          <defs>
+            <linearGradient id="bg-arch" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#34D399" stop-opacity="0.22"/>
+              <stop offset="100%" stop-color="#064E3B" stop-opacity="0"/>
+            </linearGradient>
+            <linearGradient id="gold-arc" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#FBBF24" stop-opacity="0"/>
+              <stop offset="50%" stop-color="#FBBF24" stop-opacity="0.35"/>
+              <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <!-- Subtle golden Bengal horizon arc -->
+          <path d="M0 340 Q 720 190 1440 340" stroke="url(#gold-arc)" stroke-width="1.5"/>
+          <path d="M0 375 Q 720 230 1440 375" stroke="url(#bg-arch)" stroke-width="1"/>
+          <!-- Abstracted Jatiya Sangsad & Shaheed Minar inspired civic skyline -->
+          <path d="M120 420 V340 L155 315 L190 340 V420 M240 420 V320 H290 V420 M310 420 V290 H370 V420 M640 420 V260 L720 205 L800 260 V420 M685 420 V320 A35 35 0 0 1 755 320 V420 M1060 420 V305 H1120 V420 M1150 420 V335 L1195 300 L1240 335 V420" stroke="rgba(255,255,255,0.10)" stroke-width="1.5"/>
+          <circle cx="720" cy="145" r="95" stroke="rgba(248,113,113,0.14)" stroke-width="1.5" stroke-dasharray="5 7"/>
+          <circle cx="720" cy="145" r="56" fill="rgba(220,38,38,0.10)"/>
+        </svg>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__eyebrow" data-en="1,200+ Digital Services · Accessible for All" data-bn="১,২০০+ ডিজিটাল সেবা · সবার জন্য সহজলভ্য">
+          1,200+ Digital Services · Accessible for All
+        </div>
+        <h1 id="hero-title" data-en="Find any government service in seconds." data-bn="যেকোনো সরকারি সেবা খুঁজে নিন মুহূর্তেই।">
+          Find any government service in seconds.
+        </h1>
+        <p data-en="Simple checklists, clear fees, and direct online applications across every ministry in Bangladesh — built for speed and accessibility." data-bn="প্রতিটি মন্ত্রণালয়ের সেবার সহজ চেকলিস্ট, নির্ধারিত ফি এবং সরাসরি অনলাইন আবেদন — দ্রুত ও ব্যবহারবান্ধব অভিজ্ঞতায়।">
+          Simple checklists, clear fees, and direct online applications across every ministry in Bangladesh — built for speed and accessibility.
+        </p>
+
+        <div class="search-wrap" id="search-wrap">
+          <form id="search-form" class="search-box" role="search">
+            <svg class="search-box__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <label for="service-search" class="sr-only">Search government services</label>
+            <input
+              id="service-search"
+              type="search"
+              autocomplete="off"
+              aria-autocomplete="list"
+              aria-controls="search-suggestions"
+              aria-expanded="false"
+              placeholder="Try: e-Passport, NID Correction, Land Tax…"
+              data-placeholder-en="Try: e-Passport, NID Correction, Land Tax…"
+              data-placeholder-bn="লিখুন: ই-পাসপোর্ট, এনআইডি সংশোধন, ভূমি কর…"
+            />
+            <button type="submit" class="btn btn-primary" data-en="Search" data-bn="খুঁজুন">Search</button>
+          </form>
+
+          <!-- Real-Time Scrollable Search Suggestion Box -->
+          <div id="search-suggestions" class="search-suggestions" role="listbox" aria-label="Search suggestions" hidden></div>
+        </div>
+
+        <div class="search-chips" aria-label="Popular searches">
+          <button type="button" class="chip" data-search-chip="Passport" data-chip-url="service-epassport.html" data-en="e-Passport" data-bn="ই-পাসপোর্ট">e-Passport</button>
+          <button type="button" class="chip" data-search-chip="NID" data-chip-url="service.html?s=identity" data-en="NID Correction" data-bn="এনআইডি সংশোধন">NID Correction</button>
+          <button type="button" class="chip" data-search-chip="Birth" data-chip-url="service.html?s=identity" data-en="Birth Certificate" data-bn="জন্ম নিবন্ধন">Birth Certificate</button>
+          <button type="button" class="chip" data-search-chip="Land" data-chip-url="service.html?s=land" data-en="Land Tax" data-bn="ভূমি কর">Land Tax</button>
+          <button type="button" class="chip" data-search-chip="Police" data-chip-url="service.html?s=legal" data-en="Police Clearance" data-bn="পুলিশ ক্লিয়ারেন্স">Police Clearance</button>
+        </div>
+        <div id="search-note" class="search-results-note" aria-live="polite" hidden></div>
+      </div>
+    </section>
+
+    <!-- Quick-Access Service Tiles (4x2 Desktop / 2x4 Mobile) -->
+    <section class="section" aria-labelledby="categories-title">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow" data-en="Browse by topic" data-bn="বিষয়ভিত্তিক সেবা">Browse by topic</p>
+            <h2 id="categories-title" class="section-title" data-en="Quick-Access Services" data-bn="দ্রুত সেবা নির্বাচন">Quick-Access Services</h2>
+          </div>
+          <a href="#popular-services" class="btn btn-ghost btn-sm" data-en="View popular services →" data-bn="জনপ্রিয় সেবা দেখুন →">View popular services →</a>
+        </div>
+
+        <div class="tile-grid">
+          <a href="service.html?s=identity" class="service-tile">
+            <span class="tile-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="12" r="2"/><path d="M13 10h5M13 14h3"/></svg>
+            </span>
+            <h3 data-en="Identity & Citizenship" data-bn="পরিচয় ও নাগরিকত্ব">Identity &amp; Citizenship</h3>
+            <p data-en="NID, Birth & Death Registration" data-bn="এনআইডি, জন্ম ও মৃত্যু নিবন্ধন">NID, Birth &amp; Death Registration</p>
+          </a>
+
+          <a href="service-epassport.html" class="service-tile">
+            <span class="tile-icon tile-icon--blue" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M9 17h6"/></svg>
+            </span>
+            <h3 data-en="Travel & Passport" data-bn="ভ্রমণ ও পাসপোর্ট">Travel &amp; Passport</h3>
+            <p data-en="e-Passport, Renewal, Visa Info" data-bn="ই-পাসপোর্ট, নবায়ন ও ভিসা তথ্য">e-Passport, Renewal, Visa Info</p>
+          </a>
+
+          <a href="service.html?s=land" class="service-tile">
+            <span class="tile-icon tile-icon--amber" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5 12 3l9 7.5V21H3v-10.5Z"/><path d="M9 21v-6h6v6"/></svg>
+            </span>
+            <h3 data-en="Land & Property" data-bn="ভূমি ও সম্পত্তি">Land &amp; Property</h3>
+            <p data-en="e-Mutation, Khatian, Land Tax" data-bn="ই-নামজারি, খতিয়ান ও ভূমি কর">e-Mutation, Khatian, Land Tax</p>
+          </a>
+
+          <a href="service.html?s=health" class="service-tile">
+            <span class="tile-icon tile-icon--red" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </span>
+            <h3 data-en="Health & Emergency" data-bn="স্বাস্থ্য ও জরুরি সেবা">Health &amp; Emergency</h3>
+            <p data-en="Hospitals, Vaccines, Ambulance" data-bn="হাসপাতাল, টিকা ও অ্যাম্বুলেন্স">Hospitals, Vaccines, Ambulance</p>
+          </a>
+
+          <a href="service.html?s=education" class="service-tile">
+            <span class="tile-icon tile-icon--blue" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/></svg>
+            </span>
+            <h3 data-en="Education & Jobs" data-bn="শিক্ষা ও কর্মসংস্থান">Education &amp; Jobs</h3>
+            <p data-en="Exam Results, Stipends, Teletalk" data-bn="ফলাফল, বৃত্তি ও চাকরির আবেদন">Exam Results, Stipends, Teletalk</p>
+          </a>
+
+          <a href="service.html?s=business" class="service-tile">
+            <span class="tile-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+            </span>
+            <h3 data-en="Business & Tax" data-bn="ব্যবসা ও আয়কর">Business &amp; Tax</h3>
+            <p data-en="e-TIN, Trade License, e-Return" data-bn="ই-টিআইএন, ট্রেড লাইসেন্স ও রিটার্ন">e-TIN, Trade License, e-Return</p>
+          </a>
+
+          <a href="service.html?s=agriculture" class="service-tile">
+            <span class="tile-icon tile-icon--amber" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22V12"/><path d="M12 12C7 12 4 9 4 4c5 0 8 3 8 8Z"/><path d="M12 12c5 0 8-3 8-8-5 0-8 3-8 8Z"/></svg>
+            </span>
+            <h3 data-en="Agriculture & Farmers" data-bn="কৃষি ও কৃষক">Agriculture &amp; Farmers</h3>
+            <p data-en="Subsidies, Weather, Market Rates" data-bn="ভর্তুকি, আবহাওয়া ও বাজারদর">Subsidies, Weather, Market Rates</p>
+          </a>
+
+          <a href="service.html?s=legal" class="service-tile">
+            <span class="tile-icon tile-icon--red" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></svg>
+            </span>
+            <h3 data-en="Legal & Safety" data-bn="আইন ও নিরাপত্তা">Legal &amp; Safety</h3>
+            <p data-en="Online GD, Police Clearance" data-bn="অনলাইন জিডি ও পুলিশ ক্লিয়ারেন্স">Online GD, Police Clearance</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Services Horizontal 4-Card Carousel -->
+    <section id="popular-services" class="section" style="background: rgba(235, 243, 239, 0.55);" aria-labelledby="popular-title">
+      <div class="container">
+        <div class="section-header section-header--inline">
+          <div>
+            <p class="section-eyebrow" data-en="Most requested" data-bn="সর্বাধিক ব্যবহৃত">Most requested</p>
+            <h2 id="popular-title" class="section-title" data-en="Popular Citizen Services" data-bn="জনপ্রিয় নাগরিক সেবাসমূহ">Popular Citizen Services</h2>
+            <p class="section-desc" data-en="Upfront fee, processing time, and delivery mode before you start." data-bn="আবেদন শুরুর আগেই ফি, সময় এবং সেবার ধরন জানুন।">Upfront fee, processing time, and delivery mode before you start.</p>
+          </div>
+          <a href="all-services.html" class="btn btn-secondary btn-sm section-cta" data-en="All Services" data-bn="সকল সেবা">All Services</a>
+        </div>
+
+        <div class="services-carousel" id="services-carousel">
+          <button type="button" class="carousel-arrow carousel-arrow--prev" id="carousel-prev" aria-label="Previous service" hidden>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+
+          <div class="services-carousel__track" id="carousel-track">
+            <!-- Card 1 -->
+            <article class="service-card" data-service-card data-keywords="passport e-passport travel renewal visa immigration">
+              <div class="service-card__top">
+                <span class="badge badge-hybrid" data-en="Online + Biometrics" data-bn="অনলাইন + বায়োমেট্রিক">Online + Biometrics</span>
+                <span class="service-card__agency" data-en="DIP" data-bn="পাসপোর্ট অধিদপ্তর">DIP</span>
+              </div>
+              <h3 data-en="e-Passport Application & Renewal" data-bn="ই-পাসপোর্ট আবেদন ও নবায়ন">e-Passport Application &amp; Renewal</h3>
+              <p data-en="Apply online, pay your fee digitally, and schedule a single visit to your nearest passport office." data-bn="অনলাইনে আবেদন করুন, ডিজিটাল ফি পরিশোধ করুন এবং নিকটস্থ অফিসে বায়োমেট্রিক দিন।">Apply online, pay your fee digitally, and schedule a single visit to your nearest passport office.</p>
+              <div class="service-card__meta">
+                <div>
+                  <span class="meta-label" data-en="Fee" data-bn="ফি">Fee</span>
+                  <span class="meta-value" data-en="৳4,025 – ৳13,800" data-bn="৳৪,০২৫ – ৳১৩,৮০০">৳4,025 – ৳13,800</span>
+                </div>
+                <div>
+                  <span class="meta-label" data-en="Est. Time" data-bn="সময়">Est. Time</span>
+                  <span class="meta-value" data-en="7–21 work days" data-bn="৭–২১ কর্মদিবস">7–21 work days</span>
+                </div>
+              </div>
+              <a href="service-epassport.html" class="btn btn-primary btn-sm" data-en="View Full Guide →" data-bn="বিস্তারিত গাইড →">View Full Guide →</a>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="service-card" data-service-card data-keywords="nid national id correction smart card election commission">
+              <div class="service-card__top">
+                <span class="badge badge-online" data-en="100% Online" data-bn="সম্পূর্ণ অনলাইন">100% Online</span>
+                <span class="service-card__agency" data-en="EC Bangladesh" data-bn="নির্বাচন কমিশন">EC Bangladesh</span>
+              </div>
+              <h3 data-en="NID Information Correction" data-bn="জাতীয় পরিচয়পত্র (NID) সংশোধন">NID Information Correction</h3>
+              <p data-en="Correct name, date of birth, or address errors on your National ID and download your updated card." data-bn="জাতীয় পরিচয়পত্রের নাম, জন্ম তারিখ বা ঠিকানা সংশোধন ও নতুন কপি ডাউনলোড করুন।">Correct name, date of birth, or address errors on your National ID and download your updated card.</p>
+              <div class="service-card__meta">
+                <div>
+                  <span class="meta-label" data-en="Fee" data-bn="ফি">Fee</span>
+                  <span class="meta-value" data-en="৳230 – ৳575" data-bn="৳২৩০ – ৳৫৭৫">৳230 – ৳575</span>
+                </div>
+                <div>
+                  <span class="meta-label" data-en="Est. Time" data-bn="সময়">Est. Time</span>
+                  <span class="meta-value" data-en="7–30 days" data-bn="৭–৩০ দিন">7–30 days</span>
+                </div>
+              </div>
+              <a href="service.html?s=identity" class="btn btn-secondary btn-sm" data-en="View Guide →" data-bn="গাইড দেখুন →">View Guide →</a>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="service-card" data-service-card data-keywords="birth certificate registration bdris child identity">
+              <div class="service-card__top">
+                <span class="badge badge-hybrid" data-en="Online + Local Office" data-bn="অনলাইন + স্থানীয় অফিস">Online + Local Office</span>
+                <span class="service-card__agency" data-en="BDRIS" data-bn="রেজিস্ট্রার জেনারেল">BDRIS</span>
+              </div>
+              <h3 data-en="Birth Certificate Registration" data-bn="জন্ম নিবন্ধন সনদ">Birth Certificate Registration</h3>
+              <p data-en="Register a newborn or verify and reissue an existing digital birth certificate online." data-bn="নতুন জন্ম নিবন্ধন অথবা বিদ্যমান জন্ম সনদ যাচাই ও পুনঃমুদ্রণ করুন।">Register a newborn or verify and reissue an existing digital birth certificate online.</p>
+              <div class="service-card__meta">
+                <div>
+                  <span class="meta-label" data-en="Fee" data-bn="ফি">Fee</span>
+                  <span class="meta-value" data-en="Free (0–45 days)" data-bn="বিনামূল্যে (৪৫ দিন)">Free (0–45 days)</span>
+                </div>
+                <div>
+                  <span class="meta-label" data-en="Est. Time" data-bn="সময়">Est. Time</span>
+                  <span class="meta-value" data-en="5–15 work days" data-bn="৫–১৫ কর্মদিবস">5–15 work days</span>
+                </div>
+              </div>
+              <a href="service.html?s=identity" class="btn btn-secondary btn-sm" data-en="View Guide →" data-bn="গাইড দেখুন →">View Guide →</a>
+            </article>
+
+            <!-- Card 4 -->
+            <article class="service-card" data-service-card data-keywords="land tax mutation khatian e-mutation ldtax property">
+              <div class="service-card__top">
+                <span class="badge badge-online" data-en="100% Online" data-bn="সম্পূর্ণ অনলাইন">100% Online</span>
+                <span class="service-card__agency" data-en="Ministry of Land" data-bn="ভূমি মন্ত্রণালয়">Ministry of Land</span>
+              </div>
+              <h3 data-en="Land Development Tax & e-Mutation" data-bn="ভূমি উন্নয়ন কর ও ই-নামজারি">Land Development Tax &amp; e-Mutation</h3>
+              <p data-en="Pay annual land tax digitally, receive an instant e-dakhila receipt, or submit a mutation request." data-bn="অনলাইনে ভূমি কর পরিশোধ করে তাৎক্ষণিক ই-দাখিলা নিন অথবা নামজারির আবেদন করুন।">Pay annual land tax digitally, receive an instant e-dakhila receipt, or submit a mutation request.</p>
+              <div class="service-card__meta">
+                <div>
+                  <span class="meta-label" data-en="Fee" data-bn="ফি">Fee</span>
+                  <span class="meta-value" data-en="৳1,170 (Mutation)" data-bn="৳১,১৭০ (নামজারি)">৳1,170 (Mutation)</span>
+                </div>
+                <div>
+                  <span class="meta-label" data-en="Est. Time" data-bn="সময়">Est. Time</span>
+                  <span class="meta-value" data-en="Up to 28 days" data-bn="সর্বোচ্চ ২৮ দিন">Up to 28 days</span>
+                </div>
+              </div>
+              <a href="service.html?s=land" class="btn btn-secondary btn-sm" data-en="View Guide →" data-bn="গাইড দেখুন →">View Guide →</a>
+            </article>
+          </div>
+
+          <button type="button" class="carousel-arrow carousel-arrow--next" id="carousel-next" aria-label="Next service">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tracker & Emergency Helplines Split Band -->
+    <section id="tracker" class="section" aria-label="Application tracking and emergency helplines">
+      <div class="container split-band">
+        <div class="panel-card">
+          <h2 data-en="Track Your Application" data-bn="আপনার আবেদনের অবস্থা জানুন">Track Your Application</h2>
+          <p class="panel-sub" data-en="Enter your tracking ID to check live progress without visiting an office." data-bn="অফিসে না গিয়েই ট্র্যাকিং নম্বর দিয়ে আবেদনের সর্বশেষ অবস্থা দেখুন।">Enter your tracking ID to check live progress without visiting an office.</p>
+
+          <form id="tracker-form" class="tracker-form">
+            <div class="field">
+              <label id="track-service-label" data-en="Service" data-bn="সেবা">Service</label>
+              <div class="glass-select" id="track-service-select">
+                <input type="hidden" id="track-service" value="epassport" data-label="e-Passport" />
+                <button
+                  type="button"
+                  class="glass-select__trigger"
+                  aria-haspopup="listbox"
+                  aria-expanded="false"
+                  aria-labelledby="track-service-label"
+                >
+                  <span class="glass-select__value" data-en="e-Passport" data-bn="ই-পাসপোর্ট">e-Passport</span>
+                  <svg class="glass-select__chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="6 9 12 15 18 9"/>
+                  </svg>
+                </button>
+                <ul class="glass-select__menu" role="listbox" aria-labelledby="track-service-label" hidden>
+                  <li role="option" data-value="epassport" aria-selected="true" tabindex="-1">
+                    <span data-en="e-Passport" data-bn="ই-পাসপোর্ট">e-Passport</span>
+                    <svg class="glass-select__check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  </li>
+                  <li role="option" data-value="nid" aria-selected="false" tabindex="-1">
+                    <span data-en="NID Correction" data-bn="এনআইডি সংশোধন">NID Correction</span>
+                    <svg class="glass-select__check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  </li>
+                  <li role="option" data-value="mutation" aria-selected="false" tabindex="-1">
+                    <span data-en="e-Mutation" data-bn="ই-নামজারি">e-Mutation</span>
+                    <svg class="glass-select__check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  </li>
+                  <li role="option" data-value="pcc" aria-selected="false" tabindex="-1">
+                    <span data-en="Police Clearance" data-bn="পুলিশ ক্লিয়ারেন্স">Police Clearance</span>
+                    <svg class="glass-select__check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="field">
+              <label for="track-id" data-en="Reference / OID" data-bn="রেফারেন্স / আবেদন নম্বর">Reference / OID</label>
+              <input id="track-id" type="text" placeholder="e.g. BD-2026-48192" />
+            </div>
+            <button type="submit" class="btn btn-primary" data-en="Check Status" data-bn="যাচাই করুন">Check Status</button>
+          </form>
+
+          <div id="tracker-result" class="tracker-result" role="status" aria-live="polite"></div>
+        </div>
+
+        <div id="helplines" class="panel-card panel-card--dark">
+          <h2 data-en="Emergency & Citizen Helplines" data-bn="জরুরি ও নাগরিক হেল্পলাইন">Emergency &amp; Citizen Helplines</h2>
+          <p class="panel-sub" data-en="Toll-free 24/7 numbers — tap to call from mobile." data-bn="২৪ ঘণ্টা টোল-ফ্রি নম্বর — মোবাইল থেকে সরাসরি কল করুন।">Toll-free 24/7 numbers — tap to call from mobile.</p>
+
+          <div class="helpline-grid">
+            <a href="tel:999" class="helpline-tile helpline-tile--urgent">
+              <span class="helpline-num">999</span>
+              <span class="helpline-label" data-en="National Emergency" data-bn="জাতীয় জরুরি সেবা">National Emergency</span>
+            </a>
+            <a href="tel:333" class="helpline-tile">
+              <span class="helpline-num">333</span>
+              <span class="helpline-label" data-en="Govt. Info & Services" data-bn="সরকারি তথ্য ও সেবা">Govt. Info &amp; Services</span>
+            </a>
+            <a href="tel:109" class="helpline-tile">
+              <span class="helpline-num">109</span>
+              <span class="helpline-label" data-en="Women & Child Helpline" data-bn="নারী ও শিশু নির্যাতন প্রতিরোধ">Women &amp; Child Helpline</span>
+            </a>
+            <a href="tel:16263" class="helpline-tile">
+              <span class="helpline-num">16263</span>
+              <span class="helpline-label" data-en="Health Care (Shastho Batayon)" data-bn="স্বাস্থ্য বাতায়ন">Health Care (Shastho Batayon)</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Notices & Updates (Filterable Tabs) -->
+    <section id="notices" class="section" style="padding-top: 0;" aria-labelledby="notices-title">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow" data-en="Public announcements" data-bn="সরকারি ঘোষণা">Public announcements</p>
+            <h2 id="notices-title" class="section-title" data-en="Notices & Updates" data-bn="নোটিশ ও সর্বশেষ আপডেট">Notices &amp; Updates</h2>
+          </div>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Notice categories">
+          <button type="button" class="tab-btn" role="tab" aria-selected="true" data-notice-tab="all" data-en="All" data-bn="সকল">All</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-notice-tab="circular" data-en="Circulars" data-bn="প্রজ্ঞাপন">Circulars</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-notice-tab="service" data-en="Service Alerts" data-bn="সেবা বিজ্ঞপ্তি">Service Alerts</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-notice-tab="holiday" data-en="Public Holidays" data-bn="সরকারি ছুটি">Public Holidays</button>
+        </div>
+
+        <div class="notice-list">
+          <article class="notice-item" data-notice-cat="service">
+            <div class="notice-date">27 DEC<br>2026</div>
+            <div class="notice-body">
+              <h3 data-en="Extended online e-Passport appointment slots for January 2027" data-bn="জানুয়ারি ২০২৭-এর জন্য ই-পাসপোর্ট বায়োমেট্রিক স্লট বৃদ্ধি করা হয়েছে">Extended online e-Passport appointment slots for January 2027</h3>
+              <div class="notice-meta" data-en="Department of Immigration & Passports · PDF (420 KB)" data-bn="ইমিগ্রেশন ও পাসপোর্ট অধিদপ্তর · পিডিএফ (৪২০ কেবি)">Department of Immigration &amp; Passports · PDF (420 KB)</div>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" data-read-notice="0" data-en="Read Notice" data-bn="বিস্তারিত">Read Notice</button>
+          </article>
+
+          <article class="notice-item" data-notice-cat="circular">
+            <div class="notice-date">22 DEC<br>2026</div>
+            <div class="notice-body">
+              <h3 data-en="Updated accessibility standards (WCAG 2.1 AA) for all ministry portals" data-bn="সকল মন্ত্রণালয়ের পোর্টালে অ্যাক্সেসিবিলিটি মানদণ্ড (WCAG 2.1 AA) প্রজ্ঞাপন">Updated accessibility standards (WCAG 2.1 AA) for all ministry portals</h3>
+              <div class="notice-meta" data-en="Cabinet Division & ICT Division · PDF (1.1 MB)" data-bn="মন্ত্রিপরিষদ বিভাগ ও আইসিটি বিভাগ · পিডিএফ (১.১ এমবি)">Cabinet Division &amp; ICT Division · PDF (1.1 MB)</div>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" data-download-pdf="1" data-en="Download PDF" data-bn="ডাউনলোড">Download PDF</button>
+          </article>
+
+          <article class="notice-item" data-notice-cat="holiday">
+            <div class="notice-date">18 DEC<br>2026</div>
+            <div class="notice-body">
+              <h3 data-en="Official list of Government Public Holidays for Calendar Year 2027" data-bn="২০২৭ সালের সরকারি ছুটির তালিকা প্রকাশিত">Official list of Government Public Holidays for Calendar Year 2027</h3>
+              <div class="notice-meta" data-en="Ministry of Public Administration · PDF (680 KB)" data-bn="জনপ্রশাসন মন্ত্রণালয় · পিডিএফ (৬৮০ কেবি)">Ministry of Public Administration · PDF (680 KB)</div>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" data-download-pdf="2" data-en="Download PDF" data-bn="ডাউনলোড">Download PDF</button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Notice Reader Modal -->
+  <dialog id="notice-modal" class="notice-modal" aria-labelledby="notice-modal-title">
+    <div class="notice-modal__card">
+      <div class="notice-modal__head">
+        <span id="notice-modal-badge" class="badge badge-online">Official Notice</span>
+        <button type="button" id="notice-modal-close" class="stepper-btn" aria-label="Close notice">✕</button>
+      </div>
+      <h2 id="notice-modal-title"></h2>
+      <p id="notice-modal-meta" class="notice-modal__meta"></p>
+      <div id="notice-modal-body" class="notice-modal__body"></div>
+      <div class="notice-modal__foot">
+        <button type="button" id="notice-modal-pdf" class="btn btn-primary btn-sm" data-en="Download Official PDF" data-bn="অফিশিয়াল পিডিএফ ডাউনলোড">Download Official PDF</button>
+        <button type="button" id="notice-modal-dismiss" class="btn btn-secondary btn-sm" data-en="Close" data-bn="বন্ধ করুন">Close</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2 data-en="Bangladesh National Service Hub" data-bn="বাংলাদেশ জাতীয় সেবা কেন্দ্র">Bangladesh National Service Hub</h2>
+          <p style="margin:0; max-width:34ch; color:#94A3B8;" data-en="A unified, accessible redesign concept simplifying public services for every citizen — UI Design Challenge submission." data-bn="সকল নাগরিকের জন্য সরকারি সেবা সহজীকরণের লক্ষ্যে একটি ব্যবহারবান্ধব ও অ্যাক্সেসিবল রিডিজাইন ধারণা।">
+            A unified, accessible redesign concept simplifying public services for every citizen — UI Design Challenge submission.
+          </p>
+        </div>
+        <div>
+          <h2 data-en="Citizen Services" data-bn="নাগরিক সেবা">Citizen Services</h2>
+          <ul>
+            <li><a href="service-epassport.html" data-en="e-Passport Guide" data-bn="ই-পাসপোর্ট গাইড">e-Passport Guide</a></li>
+            <li><a href="service.html?s=identity" data-en="NID & Birth Reg." data-bn="এনআইডি ও জন্ম নিবন্ধন">NID &amp; Birth Reg.</a></li>
+            <li><a href="service.html?s=land" data-en="Land Tax & Mutation" data-bn="ভূমি কর ও নামজারি">Land Tax &amp; Mutation</a></li>
+            <li><a href="#tracker" data-en="Track Application" data-bn="আবেদন যাচাই">Track Application</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 data-en="Government" data-bn="সরকার">Government</h2>
+          <ul>
+            <li><a href="#notices" data-en="Circulars & Notices" data-bn="প্রজ্ঞাপন ও নোটিশ">Circulars &amp; Notices</a></li>
+            <li><a href="#helplines" data-en="Emergency Directory" data-bn="জরুরি ডিরেক্টরি">Emergency Directory</a></li>
+            <li><a href="#main-content" data-en="Ministries & Divisions" data-bn="মন্ত্রণালয় ও বিভাগ">Ministries &amp; Divisions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 data-en="Accessibility" data-bn="অ্যাক্সেসিবিলিটি">Accessibility</h2>
+          <ul>
+            <li data-en="WCAG 2.1 AA Compliant Concept" data-bn="WCAG 2.1 AA মানদণ্ড অনুসরণ">WCAG 2.1 AA Compliant Concept</li>
+            <li data-en="Keyboard & Screen-Reader Ready" data-bn="কিবোর্ড ও স্ক্রিন-রিডার সহায়ক">Keyboard &amp; Screen-Reader Ready</li>
+            <li data-en="Bilingual: Bangla & English" data-bn="দ্বিভাষিক: বাংলা ও ইংরেজি">Bilingual: Bangla &amp; English</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-en="UI Design Concept · Aspire to Innovate (a2i), ICT Division Challenge" data-bn="ইউআই ডিজাইন ধারণা · এটুআই (a2i), আইসিটি বিভাগ চ্যালেঞ্জ">UI Design Concept · Aspire to Innovate (a2i), ICT Division Challenge</span>
+        <span>Helpline: 333 · Emergency: 999</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
