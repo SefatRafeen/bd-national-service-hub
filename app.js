@@ -913,4 +913,33 @@
   document.querySelectorAll(".lang-btn").forEach((btn) => {
     btn.addEventListener("click", () => requestAnimationFrame(moveTabIndicator));
   });
+
+  /* Keep the live URL clean without #helplines or other section hashes */
+  const stripUrlHash = () => {
+    if (window.location.hash && typeof history.replaceState === "function") {
+      history.replaceState(null, "", window.location.pathname + window.location.search);
+    }
+  };
+
+  if (window.location.hash) {
+    const initialTarget = document.getElementById(window.location.hash.slice(1));
+    if (initialTarget) {
+      requestAnimationFrame(() => initialTarget.scrollIntoView({ behavior: "smooth" }));
+    }
+    stripUrlHash();
+  }
+
+  document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+    anchor.addEventListener("click", (e) => {
+      const href = anchor.getAttribute("href");
+      if (!href || href === "#") return;
+      const target = document.getElementById(href.slice(1));
+      if (!target) return;
+      e.preventDefault();
+      target.scrollIntoView({ behavior: "smooth" });
+      stripUrlHash();
+    });
+  });
+
+  window.addEventListener("hashchange", stripUrlHash);
 })();
